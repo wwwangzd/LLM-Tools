@@ -1,4 +1,4 @@
 interface:
   display_name: "Git Safe Commit"
-  short_description: "审查当前修改的敏感信息风险并生成规范 commit 后提交全部内容"
-  default_prompt: "使用 $git-safe-commit 审查当前仓库的修改；确认无敏感信息风险后，使用规范 commit message 提交全部内容。"
+  short_description: "审查 Git 改动内容与敏感信息风险，并创建规范 commit"
+  default_prompt: "使用 $git-safe-commit 审查当前仓库的改动内容与敏感信息风险，并创建规范 commit。"

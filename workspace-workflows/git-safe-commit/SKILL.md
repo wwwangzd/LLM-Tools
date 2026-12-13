@@ -1,6 +1,6 @@
 ---
 name: git-safe-commit
-description: 审查当前 Git 仓库的全部修改内容并提交一次规范 commit。用于用户要求“帮我提交当前修改”“审查后提交”“提交 git commit”等场景。提交前先检查敏感信息泄漏风险；确认无明显风险后，提交当前项目的所有修改；提交信息需使用规范前缀，如 feat、fix、refactor、docs、chore、test、style、perf、build、ci 等，并准确概括本次提交的核心内容。
+description: 用户明确要求提交 Git 改动时使用。审查改动内容与敏感信息风险，并创建规范 commit。
 ---
 
 # Git Safe Commit
