@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue Solve"
+  short_description: "核实问题、改进或实现需求，评估影响与成本，按约束实施并验证结果"
+  default_prompt: "使用 $issue-solve 核实当前问题或需求，评估影响、成本和决策依赖，按已明确的约束实施，并汇总验证结果与未完成事项。"
