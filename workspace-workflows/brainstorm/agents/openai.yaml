@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brainstorm"
+  short_description: "为方向未定的工作决策发散思路、比较取舍，帮助形成可行动的选择"
+  default_prompt: "使用 $brainstorm 帮我探索当前尚未确定方向的工作决策，结合目标与约束比较不同思路，并收敛到可行动的选择。"
