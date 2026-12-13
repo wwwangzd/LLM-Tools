@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test-Driven Development"
+  short_description: "依据需求先建立测试约束，驱动实现，并在纯重构时保持既有行为"
+  default_prompt: "使用 $test-driven-development 根据当前需求先建立测试约束，行为变更先确认预期失败再实现，纯重构先确认绿色基线，并持续运行相关测试验证修改。"
