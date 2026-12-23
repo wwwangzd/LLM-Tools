@@ -16,7 +16,5 @@ Chinese version: [README.zh-CN.md](README.zh-CN.md)
   - `bootstrap-requirement-worktree/`: Records requirement source and PRD references, then creates isolated worktrees from the latest remote default branches.
   - `brainstorm/`: Explores options and tradeoffs for open-ended work decisions before a direction is fixed.
   - `git-safe-commit/`: Reviews Git changes for sensitive information and creates a conventional commit after the review passes.
-  - `issue-solve/`: Assesses and implements issues, improvements, or requested capabilities, for both single items and issue lists.
   - `maintain-workspace-context/`: Maintains workspace-level collaboration rules, repository context, and shared documentation for multi-repository workspaces.
   - `test-driven-development/`: Guides feature and bug-fix work through the red-green-refactor cycle.
-  - `verification-before-completion/`: Requires fresh, risk-appropriate verification before completion claims or commits.
