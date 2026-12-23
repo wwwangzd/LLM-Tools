@@ -113,9 +113,6 @@ description: 实现新功能、修复 Bug、修改既有行为或重构代码时
 - 不为测试向生产接口添加无业务意义的方法。
 - 覆盖与本次需求相关的成功、边界和错误路径。
 
-添加或修改 Mock、测试工具或测试专用清理逻辑时，完整阅读
-[`references/testing-anti-patterns.md`](references/testing-anti-patterns.md)。
-
 ## 过程记录
 
 在交付时保留足够证据说明：
