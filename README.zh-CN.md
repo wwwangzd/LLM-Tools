@@ -15,6 +15,7 @@
 - `workspace-workflows/`：提供工作区协作开发自动化流所需的 Codex skills。
   - `bootstrap-requirement-worktree/`：归档需求名称、来源与 PRD 链接，并从目标仓库最新远端默认分支创建隔离 worktree。
   - `brainstorm/`：针对方向尚未确定的工作决策发散思路并比较方案。
+  - `design-and-implementation-review/`：结合需求与使用场景，审查设计、实现和相关改动是否正确合理。
   - `git-safe-commit/`：审查当前 Git 改动的敏感信息风险，并在通过后生成规范 commit message 完成提交。
   - `maintain-workspace-context/`：维护多仓库工作区的协作规范、仓库上下文和共享文档。
   - `test-driven-development/`：使用红—绿—重构循环指导功能开发和 Bug 修复。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design and Implementation Review"
+  short_description: "结合需求与使用场景，审查设计、实现和相关改动是否正确合理"
+  default_prompt: "使用 $design-and-implementation-review，结合当前需求和使用场景，整体审查这部分设计与实现是否正确合理。"

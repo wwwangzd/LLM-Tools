@@ -15,6 +15,7 @@ Chinese version: [README.zh-CN.md](README.zh-CN.md)
 - `workspace-workflows/`: Codex skills for workspace collaboration and development automation flows.
   - `bootstrap-requirement-worktree/`: Records requirement source and PRD references, then creates isolated worktrees from the latest remote default branches.
   - `brainstorm/`: Explores options and tradeoffs for open-ended work decisions before a direction is fixed.
+  - `design-and-implementation-review/`: Checks whether designs, implementations, and related changes meet requirements and fit their intended use.
   - `git-safe-commit/`: Reviews Git changes for sensitive information and creates a conventional commit after the review passes.
   - `maintain-workspace-context/`: Maintains workspace-level collaboration rules, repository context, and shared documentation for multi-repository workspaces.
   - `test-driven-development/`: Guides feature and bug-fix work through the red-green-refactor cycle.
